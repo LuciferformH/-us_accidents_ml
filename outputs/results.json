@@ -1,0 +1,98 @@
+{
+  "Logistic Regression": {
+    "F1 Macro": 0.2067,
+    "F1 Weighted": 0.583,
+    "F1 Per Class": {
+      "Severity 1": 0.0,
+      "Severity 2": 0.827,
+      "Severity 3": 0.0,
+      "Severity 4": 0.0
+    },
+    "Accuracy": 0.705,
+    "Precision": 0.497,
+    "Recall": 0.705,
+    "Train Time(s)": 0.03
+  },
+  "Decision Tree": {
+    "F1 Macro": 0.2078,
+    "F1 Weighted": 0.5835,
+    "F1 Per Class": {
+      "Severity 1": 0.0,
+      "Severity 2": 0.8262,
+      "Severity 3": 0.0051,
+      "Severity 4": 0.0
+    },
+    "Accuracy": 0.703,
+    "Precision": 0.5218,
+    "Recall": 0.703,
+    "Train Time(s)": 0.08
+  },
+  "Random Forest": {
+    "F1 Macro": 0.2067,
+    "F1 Weighted": 0.583,
+    "F1 Per Class": {
+      "Severity 1": 0.0,
+      "Severity 2": 0.827,
+      "Severity 3": 0.0,
+      "Severity 4": 0.0
+    },
+    "Accuracy": 0.705,
+    "Precision": 0.497,
+    "Recall": 0.705,
+    "Train Time(s)": 1.9
+  },
+  "Gradient Boosting": {
+    "F1 Macro": 0.2129,
+    "F1 Weighted": 0.5857,
+    "F1 Per Class": {
+      "Severity 1": 0.0,
+      "Severity 2": 0.823,
+      "Severity 3": 0.0286,
+      "Severity 4": 0.0
+    },
+    "Accuracy": 0.698,
+    "Precision": 0.5343,
+    "Recall": 0.698,
+    "Train Time(s)": 18.22
+  },
+  "_best_model": "Gradient Boosting",
+  "_classification_report": "              precision    recall  f1-score   support\n\n  Severity 1       0.00      0.00      0.00       102\n  Severity 2       0.71      0.99      0.82      1410\n  Severity 3       0.19      0.02      0.03       388\n  Severity 4       0.00      0.00      0.00       100\n\n    accuracy                           0.70      2000\n   macro avg       0.22      0.25      0.21      2000\nweighted avg       0.53      0.70      0.59      2000\n",
+  "_confusion_matrix": [
+    [
+      0,
+      98,
+      4,
+      0
+    ],
+    [
+      0,
+      1390,
+      20,
+      0
+    ],
+    [
+      0,
+      382,
+      6,
+      0
+    ],
+    [
+      0,
+      98,
+      2,
+      0
+    ]
+  ],
+  "_top10_features": {
+    "Start_Lng": 0.1091,
+    "Temperature(F)": 0.1086,
+    "Precipitation(in)": 0.1027,
+    "Humidity(%)": 0.0996,
+    "Distance(mi)": 0.0959,
+    "Pressure(in)": 0.092,
+    "Wind_Speed(mph)": 0.0919,
+    "Start_Lat": 0.0891,
+    "Weather_Condition": 0.0369,
+    "hour": 0.0355
+  }
+}
