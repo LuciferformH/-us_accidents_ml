@@ -116,7 +116,3 @@ After running `train.py`, the `outputs/` folder will contain:
 
 ---
 
-## Citation
-
-Moosavi, Sobhan, et al. "A Countrywide Traffic Accident Dataset", 2019.  
-Moosavi, Sobhan, et al. "Accident Risk Prediction based on Heterogeneous Sparse Data", ACM SIGSPATIAL 2019.
